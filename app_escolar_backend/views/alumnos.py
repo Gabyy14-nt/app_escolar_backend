@@ -44,7 +44,7 @@ class AlumnosView(generics.CreateAPIView):
         
         if user.is_valid():
             # Datos del usuario --- esto va en la tabla auth_user
-            role = request.data['rol']
+            role = "alumno"
             first_name = request.data['first_name']
             last_name = request.data['last_name']
             email = request.data['email']
